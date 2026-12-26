@@ -1,6 +1,6 @@
 {
   "name": "aliyunoss-cli",
-  "version": "1.3.7",
+  "version": "1.3.8",
   "description": "Alibaba Cloud OSS file upload CLI.",
   "main": "lib/index.js",
   "bin": {
@@ -41,7 +41,11 @@
     "oss",
     "cli"
   ],
-  "author": "Cheng",
+  "author": {
+    "name": "Cheng",
+    "email": "mazeyqian@gmail.com",
+    "url": "https://github.com/chengchuu"
+  },
   "license": "MIT",
   "bugs": {
     "url": "https://github.com/chengchuu/aliyunoss-cli/issues"
